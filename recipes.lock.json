@@ -3,12 +3,12 @@
   "recipes_sha256": "26659fe3ef82d3054ec6d4fa7385b26165b7e784278bce892efe56a585ceb9e3",
   "packages": {
     "bun": {
-      "version": "1.4.5",
-      "tag": "bun-v1.4.5",
+      "version": "1.5.0",
+      "tag": "bun-v1.5.0",
       "mode": "upstream",
       "reason": "explicit:upstream",
-      "fingerprint": "b9b5af764d76010f3ce205a0ffd36a4951560621db7cc07f87a9d1a41dbb7170",
-      "artifact": "bun-1.4.5-b9b5af764d76-windows-x64.zip"
+      "fingerprint": "7a7061d8762c47eb045333d508ffa6a909af3b4dd054e196a129efae39bbcafe",
+      "artifact": "bun-1.5.0-7a7061d8762c-windows-x64.zip"
     },
     "caddy": {
       "version": "2.11.7",

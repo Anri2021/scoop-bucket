@@ -43,12 +43,12 @@
       "artifact": "headplane-0.8.3-3ffe4ac87809-windows-x64.zip"
     },
     "headscale": {
-      "version": "0.29.8",
-      "tag": "v0.29.8",
+      "version": "0.29.9",
+      "tag": "v0.29.9",
       "mode": "cloud",
       "reason": "explicit:cloud",
-      "fingerprint": "f774b52c17c424a610e76e8409181575784f850da1254217aaa15861d00187d3",
-      "artifact": "headscale-0.29.8-f774b52c17c4-windows-x64.zip"
+      "fingerprint": "7df8132877b4c5078e59d0c3ab532749351aee003e35be3e032671a9170e5424",
+      "artifact": "headscale-0.29.9-7df8132877b4-windows-x64.zip"
     },
     "ipv6-advertiser": {
       "version": "1.0.4",

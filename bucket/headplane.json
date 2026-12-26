@@ -1,10 +1,10 @@
 {
-  "version": "0.8.3",
+  "version": "0.8.4",
   "description": "A frontend for headscale",
   "homepage": "https://github.com/tale/headplane",
   "license": "AGPL-3.0-only",
-  "url": "https://github.com/Anri2021/scoop-bucket/releases/download/headplane-v0.8.3/headplane-0.8.3-3ffe4ac87809-windows-x64.zip",
-  "hash": "3b5a5c6eff79c5217c47532402d62f7fc65850792ddf984db595164d43abf432",
+  "url": "https://github.com/Anri2021/scoop-bucket/releases/download/headplane-v0.8.4/headplane-0.8.4-284e9fd345db-windows-x64.zip",
+  "hash": "b877a4abb2dd8dbae26e745d94d388655fb54a27c3ba6d353f71f37c46e5d221",
   "bin": "headplane.cmd",
   "depends": "nodejs",
   "persist": [

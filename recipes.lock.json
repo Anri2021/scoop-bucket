@@ -35,12 +35,12 @@
       "artifact": "dex-2.46.1-00a149a2e4c1-windows-x64.zip"
     },
     "headplane": {
-      "version": "0.8.3",
-      "tag": "v0.8.3",
+      "version": "0.8.4",
+      "tag": "v0.8.4",
       "mode": "cloud",
       "reason": "explicit:cloud",
-      "fingerprint": "3ffe4ac878098449df9707bc2d7ad629c82b148e3b79f60c5e8c13ae1025216a",
-      "artifact": "headplane-0.8.3-3ffe4ac87809-windows-x64.zip"
+      "fingerprint": "284e9fd345db2cad5295906d4b89e2c589ecc866e73b7a29e8039f8b61bbbd2c",
+      "artifact": "headplane-0.8.4-284e9fd345db-windows-x64.zip"
     },
     "headscale": {
       "version": "0.29.9",

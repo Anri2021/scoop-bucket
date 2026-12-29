@@ -1,10 +1,10 @@
 {
-  "version": "1.19.0",
+  "version": "1.20.0",
   "description": "Pack repository contents into a single AI-friendly document",
   "homepage": "https://repomix.com",
   "license": "MIT",
-  "url": "https://github.com/Anri2021/scoop-bucket/releases/download/repomix-v1.19.0/repomix-1.19.0-1fa4a07ebe98-windows-x64.zip",
-  "hash": "8c4330e2e0ee7ad086ba22f6e23b30fc2feebbb08a6aa9892a32c54f5e842692",
+  "url": "https://github.com/Anri2021/scoop-bucket/releases/download/repomix-v1.20.0/repomix-1.20.0-4112461652ed-windows-x64.zip",
+  "hash": "8e0c4123d55b075afd7f370aae5304527a423236afeb0eee34245c83690428c9",
   "bin": "repomix.cmd",
   "depends": "nodejs"
 }
